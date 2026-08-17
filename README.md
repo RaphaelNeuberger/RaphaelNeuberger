@@ -50,15 +50,6 @@ At [NewmountainsIT](https://newmountains.it) we help SMEs work smarter — every
 ![Shopware](https://img.shields.io/badge/Shopware_6-189EFF?style=flat-square&logo=shopware&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RaphaelNeuberger&show_icons=true&theme=default&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RaphaelNeuberger&layout=compact&hide_border=true)
-
-</div>
-
 ---
 
 ## 🇩🇪 Über mich
