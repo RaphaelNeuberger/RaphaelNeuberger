@@ -29,6 +29,31 @@ At [NewmountainsIT](https://newmountains.it) we help SMEs work smarter — every
 - Training as **AI Manager** (AI Akademie) and **Fullstack Developer** (Developer Akademie)
 - Building AI-first solutions and automations for German SMEs
 
+## 💼 Portfolio projects
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-raphael--neuberger.de-2ea3f2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://raphael-neuberger.de)
+
+### Backend (Python · Django · Django REST Framework)
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **Coderr** | REST API for a freelancer marketplace – offers in three packages, orders, reviews, token auth with customer and business roles | [Live demo](https://coderr.raphael-neuberger.de) · [Code](https://github.com/RaphaelNeuberger/Coderr-Backend) |
+| **KanMind** | REST API for a kanban app – boards, members, tasks with status, priority, assignee and reviewer, comments | [Live demo](https://kanmind.raphael-neuberger.de) · [Code](https://github.com/RaphaelNeuberger/KanMind-Backend) |
+| **Quizly** | Turns any YouTube video into a quiz – yt-dlp, Whisper transcription, Gemini question generation, JWT in HttpOnly cookies | [Code](https://github.com/RaphaelNeuberger/Quizly-Backend) |
+| **Videoflix** | Video streaming API – e-mail activation, JWT cookies, HLS conversion in 480p/720p/1080p with Django RQ, Redis, Docker | [Code](https://github.com/RaphaelNeuberger/videoflix-backend) |
+
+### Frontend (Angular · TypeScript · JavaScript)
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **Join – Issue Collector** | Kanban board that turns incoming requests into tasks via n8n and an LLM | [Live demo](https://issue-collector.raphael-neuberger.de) · [Code](https://github.com/RaphaelNeuberger/Join-Issue-Collector) |
+| **DABubble** | Slack-like team messenger with channels, threads and real-time sync (team project) | [Live demo](https://dabubble.raphael-neuberger.de) · [Code](https://github.com/RaphaelNeuberger/Dabubble) |
+| **Join** | Kanban task manager with drag and drop (team project) | [Live demo](https://join.raphael-neuberger.de) · [Code](https://github.com/RaphaelNeuberger/Join) |
+| **Code à la Cuisine** | Angular recipe app with an AI workflow | [Live demo](https://code-a-cuisine.raphael-neuberger.de) · [Code](https://github.com/RaphaelNeuberger/Code-a-Cuisine) |
+| **El Pollo Loco** | Object-oriented jump-and-run game | [Live demo](https://elpolloloco.raphael-neuberger.de) · [Code](https://github.com/RaphaelNeuberger/El-Pollo-Loco) |
+
+➡️ All projects: **[raphael-neuberger.de](https://raphael-neuberger.de)**
+
 ## 🛠️ Tech Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
